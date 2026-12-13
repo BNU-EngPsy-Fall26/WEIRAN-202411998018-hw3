@@ -101,3 +101,13 @@
 .app-page .privacy{font-size:11px}
 @media(max-width:720px){.app-page .side-nav{margin-top:0}}
 @media(max-width:520px){.app-page .prompt-card{min-height:62px}.app-page .prompt-text{font-size:13px}.app-page .welcome h1{margin-top:0}}
+
+
+/* Contextual follow-up prompts keep the main learning flow conversational. */
+.app-page .followup-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.app-page .followup-actions button{
+ border:1px solid #dce1d8;border-radius:8px;background:#f8f9f6;color:#3e493a;
+ padding:7px 11px;font:inherit;font-size:12px;cursor:pointer;transition:background .15s,border-color .15s
+}
+.app-page .followup-actions button:hover{background:#e9eee6;border-color:#bdc9b7}
+.app-page .followup-actions button:focus-visible{outline:2px solid #697d61;outline-offset:2px}
